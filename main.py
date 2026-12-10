@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "The log line nobody read for eight months proved the breach started the morning we launched."
+ENTRY = "The log line nobody read for eight months murmured the breach started the morning we launched."
 
 
 def main() -> None:
